@@ -1,5 +1,5 @@
 ---
-trigger: always_on
+trigger: manual
 ---
 
 # SEARCHING FOR FILES (whenever you search for a file)
