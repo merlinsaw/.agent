@@ -1,0 +1,1 @@
+follow the design rules in .cursor\rules\design\design.mdc
